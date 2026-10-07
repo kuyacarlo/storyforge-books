@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "title": "Test Book",
+    "subtitle": "A Sample Technical Book",
+    "author": "Test Author",
+    "version": "1.0.0",
+    "language": "en"
+  },
+  "chapters": [
+    { "file": "chapters/ch01.md", "title": "Introduction" },
+    { "file": "chapters/ch02.md", "title": "Getting Started" }
+  ],
+  "assetsDir": "images"
+}
