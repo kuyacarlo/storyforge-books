@@ -1,31 +1,9 @@
-# storyforge-books
+# storyforge-books — handoff
 
-## Function List
-- Technical book compiler (Leanpub/EPUB/PDF generation)
-- Markdown-to-EPUB conversion with custom styling
-- Chapter and section management with hierarchical outlines
-- Citation and reference bibliography generation
-- Template system for different book types (technical, narrative, mixed)
-- Export to multiple formats (EPUB, PDF, Leanbook format)
-
-## Tech Stack
-- Language: TypeScript, Rust (for PDF generation)
-- Framework: Leanpub CLI, pandoc, custom Rust binaries
-- Build/Deploy: Node.js build pipeline, Rust compiler, CI/CD
-- DB/Storage: local markdown files, bibliography database
-- Other: .git repo, forgejo remote (kuyacarlo/storyforge-books), Leanpub integration, TypeScript toolchain
-
-## Current Status
-- State: prototype — candidate for more visible home than sorted/
-- Last known working: EPUB export functional; PDF generation in progress
-- Blockers: PDF layout engine finalization, template system completion
-- Repo ownership: kuyacarlo
-
-## Location
-- sorted/projects/storyforge-books
-
-## Dedup Candidate
-- no — unique book compilation tool
-
-## Merge Target
-- none (standalone prototype)
+**Stack:** TypeScript/Node ESM; markdown-it, gray-matter, yaml; Vitest.
+**Status:** MVP engine complete — 28/28 tests passing and `pnpm build` (`tsc`) clean (verified 2026-12-25).
+**Features:** `Book.txt`/`storyforge.json` manifest parser, markdown preprocessor (fences/diagrams/TOC), Leanpub/EPUB/PDF exporters.
+**Run:** `pnpm install && pnpm build && pnpm test`
+**Next:** PDF layout polish and template system (see HANDOFF notes / repo issues).
+**Remotes:** GitHub `kuyacarlo/storyforge-books` and Forgejo `kuyacarlo/storyforge-books` (master pushed).
+**Archived:** 2026-12-25.
